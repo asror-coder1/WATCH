@@ -1,0 +1,150 @@
+:root {
+    --bg-main: #f9f9f9;
+    --text-main: #000000;
+    --text-sub: #777777;
+    --text-gray: #555555;
+    --btn-bg: #0071e3;
+    --btn-text: #ffffff;
+    --ellipse-light: #ffe6d3;
+    --ellipse-dark: #ffd8c2;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+  }
+  
+  body {
+    background: var(--bg-main);
+    color: var(--text-main);
+    overflow-x: hidden;
+  }
+  
+  .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px 120px;
+    min-height: 100vh;
+  }
+  
+  .text-content {
+    max-width: 480px;
+  }
+  
+  .subheading {
+    font-size: 16px;
+    color: var(--text-sub);
+    margin-bottom: 16px;
+  }
+  
+  .main-heading {
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .price {
+    font-size: 22px;
+    color: var(--text-gray);
+    margin-bottom: 20px;
+  }
+  
+  .desc {
+    font-size: 16px;
+    color: var(--text-sub);
+    line-height: 26px;
+    margin-bottom: 16px;
+  }
+  
+  .color-title {
+    font-size: 16px;
+    color: var(--text-gray);
+    margin-top: 20px;
+    margin-bottom: 15px;
+  }
+  
+  .colors {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 40px;
+  }
+  
+  .color {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+    border: 2px solid transparent;
+  }
+  
+  .color:hover {
+    transform: scale(1.1);
+  }
+  
+  .color.active {
+    border-color: var(--text-main);
+  }
+  
+  .buy-btn {
+    background: var(--btn-bg);
+    color: var(--btn-text);
+    font-size: 16px;
+    padding: 12px 36px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background 0.3s;
+    box-shadow: 0 4px 10px rgba(0, 113, 227, 0.25);
+  }
+  
+  .buy-btn:hover {
+    background: #005fcc;
+  }
+  
+  /* 🔹 Soat joylashuvi */
+  .image-side {
+    position: relative;
+  }
+  
+  .circle-bg {
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    right: -200px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: linear-gradient(180deg, var(--ellipse-light), var(--ellipse-dark));
+    border-radius: 50%;
+    z-index: 0;
+  }
+  
+  /* 🔹 Kichik orqa soat */
+  .small-watch {
+    position: absolute;
+    z-index: 1;
+    width: 320px;
+    opacity: 0.4;
+    filter: blur(8px);
+    top: 100px;
+    right: 100px;
+    transform: rotate(-10deg);
+    transition: all 0.4s;
+  }
+  
+  /* 🔹 Asosiy old soat */
+  .main-watch {
+    position: relative;
+    z-index: 2;
+    width: 420px;
+    transition: transform 0.3s, filter 0.3s;
+  }
+  
+  .main-watch:hover {
+    transform: scale(1.05);
+  }
+  
